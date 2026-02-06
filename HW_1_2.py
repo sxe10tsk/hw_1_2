@@ -191,3 +191,5 @@ print(avg_course_grade([student1, student2], 'Java'))
 print(lecturer1 <= lecturer2)
 
 print(student2 <= student1)
+
+
